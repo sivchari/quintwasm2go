@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "vars": [
+    "n",
+    "mbt::actionTaken",
+    "mbt::nondetPicks"
+  ],
+  "states": [
+    {
+      "#meta": {
+        "index": 0
+      },
+      "mbt::actionTaken": "init",
+      "mbt::nondetPicks": {},
+      "n": {
+        "#bigint": "9007199254740992"
+      }
+    },
+    {
+      "#meta": {
+        "index": 1
+      },
+      "mbt::actionTaken": "step",
+      "mbt::nondetPicks": {},
+      "n": {
+        "#bigint": "9007199254740993"
+      }
+    },
+    {
+      "#meta": {
+        "index": 2
+      },
+      "mbt::actionTaken": "step",
+      "mbt::nondetPicks": {},
+      "n": {
+        "#bigint": "9007199254740994"
+      }
+    },
+    {
+      "#meta": {
+        "index": 3
+      },
+      "mbt::actionTaken": "step",
+      "mbt::nondetPicks": {},
+      "n": {
+        "#bigint": "9007199254740995"
+      }
+    }
+  ]
+}

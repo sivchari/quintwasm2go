@@ -1,0 +1,4 @@
+/*.go linguist-generated=true
+/*.s linguist-generated=true
+/data.bin binary
+/*_test.go linguist-generated=false

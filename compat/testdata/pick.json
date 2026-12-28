@@ -1,0 +1,44 @@
+{
+  "status": "violation",
+  "vars": [
+    "n",
+    "mbt::actionTaken",
+    "mbt::nondetPicks"
+  ],
+  "states": [
+    {
+      "#meta": {
+        "index": 0
+      },
+      "mbt::actionTaken": "init",
+      "mbt::nondetPicks": {
+        "amount": {
+          "tag": "None",
+          "value": {
+            "#tup": []
+          }
+        }
+      },
+      "n": {
+        "#bigint": "0"
+      }
+    },
+    {
+      "#meta": {
+        "index": 1
+      },
+      "mbt::actionTaken": "step",
+      "mbt::nondetPicks": {
+        "amount": {
+          "tag": "Some",
+          "value": {
+            "#bigint": "2"
+          }
+        }
+      },
+      "n": {
+        "#bigint": "2"
+      }
+    }
+  ]
+}
