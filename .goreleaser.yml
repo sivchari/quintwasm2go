@@ -1,0 +1,11 @@
+version: 2
+project_name: quintwasm2go
+
+builds:
+  - skip: true
+
+changelog:
+  sort: asc
+
+release:
+  use_existing_draft: true
