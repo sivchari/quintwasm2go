@@ -1,6 +1,6 @@
 # quintwasm2go
 
-Go package generated from [quint-wasm v0.1.0](https://github.com/sivchari/quint-wasm/releases/tag/v0.1.0)
+Go package generated from [quint-wasm v0.1.1](https://github.com/sivchari/quint-wasm/releases/tag/v0.1.1)
 using [wasm2go v0.9.1](https://github.com/goccy/wasm2go/releases/tag/v0.9.1).
 The generated package and its embedded data are checked in. Running a specification
 requires Go 1.27 or later and uses the Go standard library.
@@ -30,7 +30,7 @@ func main() {
 ```
 
 Create a fresh module for each request. Inspect the JSON response's `status`
-for errors or invariant violations. See the [request format](https://github.com/sivchari/quint-wasm/tree/v0.1.0#run-a-specification)
+for errors or invariant violations. See the [request format](https://github.com/sivchari/quint-wasm/tree/v0.1.1#run-a-specification)
 for parsing, type checking and simulation options.
 
 ## Update the generated package

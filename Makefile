@@ -1,4 +1,4 @@
-QUINT_WASM = v0.1.0
+QUINT_WASM = v0.1.1
 WASM2GO = v0.9.1
 
 .PHONY: generate verify
