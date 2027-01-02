@@ -128251,12 +128251,12 @@ func fn1281(m *Module) {
 	if i32_popcnt(int32(1)) != 1 {
 		goto A
 	}
-	t = fn29(m, 1146140)
+	t = fn29(m, 1276631)
 	a = m.M
 	m.g0 = V + 16
 	fn649(m)
 	a = m.M
-	memoryInit(m, 7760, t, int32(0), int32(1146140))
+	memoryInit(m, 7760, t, int32(0), int32(1276631))
 	cH = m.g0
 	b = cH - 80
 	m.g0 = b
@@ -128395,7 +128395,7 @@ B:
 	aE = *(*int32)(unsafe.Add(a, uint32(c)))
 	*(*int32)(unsafe.Add(a, uint32(c))) = aE + 1
 	*(*int32)(unsafe.Add(a, uint32(c))) = aE + 2
-	av = fn104(m, c, t, 1146140)
+	av = fn104(m, c, t, 1276631)
 	a = m.M
 	if av&-4294967296 == 25769803776 {
 		goto K

@@ -2,3 +2,5 @@
 /*.s linguist-generated=true
 /data.bin binary
 /*_test.go linguist-generated=false
+/evaluator/** linguist-generated=true
+/evaluator/data.bin binary
